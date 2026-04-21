@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+slate_files/
+cookies.json
+session.json
